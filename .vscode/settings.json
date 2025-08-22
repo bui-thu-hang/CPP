@@ -1,0 +1,19 @@
+{
+    "files.associations": {
+        "ios": "cpp",
+        "iostream": "cpp",
+        "ostream": "cpp",
+        "__locale": "cpp",
+        "random": "cpp",
+        "istream": "cpp",
+        "string": "cpp",
+        "iosfwd": "cpp",
+        "set": "cpp",
+        "map": "cpp",
+        "iomanip": "cpp",
+        "complex": "cpp",
+        "valarray": "cpp",
+        "filesystem": "cpp",
+        "vector": "cpp"
+    }
+}
